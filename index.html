@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>American Pronunciation & Sentence Stress</title>
+<style>
+  :root{
+    --bg:#f7f5f0; --card:#fff; --ink:#1f2328; --muted:#5b6470;
+    --accent:#c2410c; --accent-soft:#fff1e8; --line:#e6e1d8;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:24px 16px 64px;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Georgia,serif;line-height:1.55}
+  .wrap{max-width:900px;margin:0 auto}
+  h1{font-size:1.7rem;margin:0 0 4px;letter-spacing:-.01em}
+  .sub{color:var(--muted);margin:0 0 28px;font-size:.95rem}
+  h2{font-size:1.25rem;margin:38px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+  h3{font-size:1.05rem;margin:22px 0 8px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:18px 20px;margin:14px 0;box-shadow:0 1px 2px rgba(0,0,0,.03)}
+  .rule{background:var(--accent-soft);border-left:4px solid var(--accent);
+    border-radius:0 10px 10px 0;padding:14px 18px;margin:14px 0}
+  .rule strong{color:var(--accent)}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.95rem}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:#faf8f3;font-weight:600}
+  .stress{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.02em}
+  .weak{color:var(--muted);font-weight:400;font-style:italic}
+  .flap{font-weight:700;color:#0f766e}
+  .sentence{font-size:1.08rem;padding:12px 14px;background:#faf8f3;border-radius:10px;
+    margin:10px 0;line-height:1.9}
+  details{margin:8px 0 18px;border:1px solid var(--line);border-radius:10px;
+    background:var(--card);overflow:hidden}
+  summary{cursor:pointer;padding:10px 14px;font-weight:600;color:var(--accent);
+    background:#fffaf6;list-style:none;user-select:none}
+  summary::-webkit-details-marker{display:none}
+  summary::before{content:"▸ ";display:inline-block;transition:transform .15s}
+  details[open] summary::before{transform:rotate(90deg)}
+  details .body{padding:4px 16px 14px;font-size:.95rem}
+  details .body p{margin:8px 0}
+  .tip{font-size:.9rem;color:var(--muted);margin:8px 0}
+  .pill{display:inline-block;background:#0f766e;color:#fff;font-size:.72rem;
+    padding:2px 8px;border-radius:999px;vertical-align:middle;margin-left:6px}
+  .warm{background:#fffdf8;border:2px dashed var(--accent);border-radius:14px;
+    padding:18px 20px;margin:18px 0}
+  .warm h2{margin-top:0;border-bottom:none;padding-bottom:0}
+  footer{margin-top:48px;color:var(--muted);font-size:.85rem;text-align:center}
+  @media(max-width:560px){body{padding:16px 10px 48px}h1{font-size:1.4rem}
+    .sentence{font-size:1rem;padding:10px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>American Pronunciation & Sentence Stress</h1>
+  <p class="sub">B1 · reading aloud · sound, rhythm, stress</p>
+
+  <!-- ================= WARM-UP ================= -->
+  <div class="warm">
+    <h2>Warm-up: Same Words, Different Meaning</h2>
+    <p class="tip">Read this sentence. Just read it.</p>
+
+    <div class="sentence">I didn’t say she stole the money.</div>
+
+    <p class="tip">Now listen. Say it again and put the stress on a different word each time. What changes?</p>
+
+    <div class="sentence"><span class="stress">I</span> didn’t say she stole the money.</div>
+    <p class="tip">Maybe someone else said it.</p>
+
+    <div class="sentence">I <span class="stress">DIDN’T</span> say she stole the money.</div>
+    <p class="tip">I never said that.</p>
+
+    <div class="sentence">I didn’t <span class="stress">SAY</span> she stole the money.</div>
+    <p class="tip">Maybe I implied it, but I didn’t say it.</p>
+
+    <div class="sentence">I didn’t say <span class="stress">SHE</span> stole the money.</div>
+    <p class="tip">Maybe someone else stole it.</p>
+
+    <div class="sentence">I didn’t say she <span class="stress">STOLE</span> the money.</div>
+    <p class="tip">Maybe she borrowed it.</p>
+
+    <div class="sentence">I didn’t say she stole the <span class="stress">MONEY</span>.</div>
+    <p class="tip">Maybe she stole something else.</p>
+
+    <p class="tip">Now you. Say it and make me guess what you mean. Then we swap.</p>
+  </div>
+
+  <!-- ================= 1. SENTENCE STRESS ================= -->
+  <h2>1. Sentence Stress</h2>
+
+  <div class="rule">
+    <strong>The rule:</strong> not every word is equal. <em>Content words</em> are
+    <strong>louder, longer, higher</strong>. <em>Function words</em> are
+    <strong>quieter, shorter, weaker</strong>.
+  </div>
+
+  <table>
+    <tr><th>Type</th><th>What</th><th>How it sounds</th></tr>
+    <tr><td><strong>Content words</strong><br>(meaning)</td>
+      <td>nouns, verbs, adjectives, adverbs, question words</td>
+      <td>loud, clear, long — <span class="stress">STRESS</span></td></tr>
+    <tr><td><strong>Function words</strong><br>(grammar)</td>
+      <td>articles, prepositions, conjunctions, pronouns, auxiliaries, <em>to</em></td>
+      <td>quiet, fast, often /ə/ — <span class="weak">weak</span></td></tr>
+  </table>
+
+  <h3>Weak forms you must use</h3>
+  <table>
+    <tr><th>Word</th><th>Weak form</th><th>Example</th></tr>
+    <tr><td>for</td><td>/fə/</td><td><span class="weak">for</span> three years</td></tr>
+    <tr><td>to</td><td>/tə/</td><td><span class="weak">to</span> get better</td></tr>
+    <tr><td>and</td><td>/ən/</td><td>a little <span class="weak">and</span> a lot</td></tr>
+    <tr><td>can</td><td>/kən/</td><td><span class="weak">can</span> you hear it?</td></tr>
+    <tr><td>have to</td><td>/hæftə/</td><td>you <span class="weak">have to</span> try</td></tr>
+    <tr><td>was</td><td>/wəz/</td><td>it <span class="weak">was</span> terrible</td></tr>
+    <tr><td>will</td><td>/wəl/</td><td>somebody <span class="weak">will</span> ask</td></tr>
+  </table>
+
+  <h3>Three tools</h3>
+  <div class="card">
+    <p><strong>1. Clap.</strong> Clap on every stressed syllable. If the clap lands wrong, read the sentence again.</p>
+    <p><strong>2. Contrast.</strong> Ask: “What is new here?” — those are the stressed words.</p>
+    <p><strong>3. Weak forms.</strong> Do not pronounce <em>for, to, and, can</em> in full. Let them fly.</p>
+  </div>
+
+  <!-- ================= 2. AMERICAN SOUNDS ================= -->
+  <h2>2. American Sounds</h2>
+
+  <h3>Flap T <span class="pill">t → d</span></h3>
+  <p class="tip">Between vowels, <strong>t</strong> becomes a soft <strong>d</strong>.</p>
+  <table>
+    <tr><th>Spelling</th><th>Sounds like</th><th>Spelling</th><th>Sounds like</th></tr>
+    <tr><td>water</td><td><span class="flap">wader</span></td><td>party</td><td><span class="flap">pardy</span></td></tr>
+    <tr><td>better</td><td><span class="flap">bedder</span></td><td>thirty</td><td><span class="flap">thirdy</span></td></tr>
+    <tr><td>city</td><td><span class="flap">ciddy</span></td><td>forty</td><td><span class="flap">fordy</span></td></tr>
+    <tr><td>little</td><td><span class="flap">liddle</span></td><td>daughter</td><td><span class="flap">daughder</span></td></tr>
+    <tr><td>getting</td><td><span class="flap">gedding</span></td><td>writer</td><td><span class="flap">rider</span></td></tr>
+    <tr><td>pretty</td><td><span class="flap">preddy</span></td><td>later</td><td><span class="flap">lader</span></td></tr>
+    <tr><td>matter</td><td><span class="flap">madder</span></td><td>waiting</td><td><span class="flap">wading</span></td></tr>
+  </table>
+
+  <h3>Æ — flat A <span class="pill">/ɑː/ → /æ/</span></h3>
+  <table>
+    <tr><th>Word</th><th>American</th><th>Word</th><th>American</th></tr>
+    <tr><td>can’t</td><td><span class="flap">kænt</span></td><td>fast</td><td><span class="flap">fæst</span></td></tr>
+    <tr><td>dance</td><td><span class="flap">dæns</span></td><td>path</td><td><span class="flap">pæth</span></td></tr>
+    <tr><td>answer</td><td><span class="flap">ænser</span></td><td>half</td><td><span class="flap">hæf</span></td></tr>
+    <tr><td>ask</td><td><span class="flap">æsk</span></td><td>tomato</td><td><span class="flap">tomæto</span></td></tr>
+    <tr><td>class</td><td><span class="flap">klæs</span></td><td>actually</td><td><span class="flap">ækchually</span></td></tr>
+  </table>
+
+  <h3>R-colored vowels <span class="pill">r is heard</span></h3>
+  <p class="tip">Americans pronounce <strong>r</strong> at the end of a word or before a consonant.</p>
+  <table>
+    <tr><th>Word</th><th>American</th><th>Word</th><th>American</th></tr>
+    <tr><td>car</td><td><span class="flap">carr</span></td><td>doctor</td><td><span class="flap">docterr</span></td></tr>
+    <tr><td>teacher</td><td><span class="flap">teacherr</span></td><td>sister</td><td><span class="flap">sisterr</span></td></tr>
+    <tr><td>mother</td><td><span class="flap">motherr</span></td><td>better</td><td><span class="flap">bedderr</span></td></tr>
+    <tr><td>water</td><td><span class="flap">waderr</span></td><td>later</td><td><span class="flap">laderr</span></td></tr>
+  </table>
+
+  <h3>Linking <span class="pill">connected speech</span></h3>
+  <div class="card">
+    <p>Consonant + vowel: <em>get‿a</em> → /ɡeɾə/, <em>made‿a</em> → /meɪdə/</p>
+    <p>Vowel + vowel: <em>go‿on</em> → /ɡoʊwɑn/, <em>I‿am</em> → /aɪjæm/</p>
+  </div>
+
+  <!-- ================= 3. PRACTICE ================= -->
+  <h2>3. Practice: Read Aloud</h2>
+  <p class="tip">Read each sentence silently first. Mark the stressed words. Then read it aloud. Open the answer after.</p>
+
+  <div class="sentence">I’ve been trying to get a little better at this every day.</div>
+  <details>
+    <summary>Answer & explanation</summary>
+    <div class="body">
+      <p><span class="stress">TRYING</span> · <span class="stress">LITTLE</span> · <span class="stress">BETTER</span> · <span class="stress">EVERY</span> · <span class="stress">DAY</span></p>
+      <p><em>I’ve been</em> → /aɪv bɪn/ fast; <em>to get a</em> → /tə ɡeɾə/ weak, with flap T in <em>get a</em>; <em>at this</em> → /ət ðɪs/ weak. Stress falls on meaning: <strong>trying, little, better, every, day</strong>.</p>
+    </div>
+  </details>
+
+  <div class="sentence">The first pizza was terrible, but I didn’t quit.</div>
+  <details>
+    <summary>Answer & explanation</summary>
+    <div class="body">
+      <p><span class="stress">FIRST</span> · <span class="stress">PIZZA</span> · <span class="stress">TERRIBLE</span> · <span class="stress">QUIT</span></p>
+      <p><em>The</em> → /ðə/, <em>was</em> → /wəz/, <em>but I didn’t</em> → /bət aɪ ˈdɪdnt/ fast. Stress on <strong>first, pizza, terrible, quit</strong>. <em>didn’t</em> often gets stress too — it is a negative, it changes the meaning. <em>terrible</em> has a strong American /r/: <span class="flap">terrrəbəl</span>.</p>
+    </div>
+  </details>
+
+  <div class="sentence">You don’t have to be amazing on day one.</div>
+  <details>
+    <summary>Answer & explanation</summary>
+    <div class="body">
+      <p><span class="stress">DON’T</span> · <span class="stress">AMAZING</span> · <span class="stress">DAY</span> · <span class="stress">ONE</span></p>
+      <p><em>You</em> → /jə/, <em>have to</em> → /hæftə/, <em>be</em> → /bi/ weak, <em>on</em> → /ən/. Stress on <strong>don’t, amazing, day, one</strong>. <em>don’t</em> is stressed because it is a negative.</p>
+    </div>
+  </details>
+
+  <div class="sentence">A little better today, a lot better later.</div>
+  <details>
+    <summary>Answer & explanation</summary>
+    <div class="body">
+      <p><span class="stress">LITTLE</span> · <span class="stress">BETTER</span> · <span class="stress">TODAY</span> · <span class="stress">LOT</span> · <span class="stress">BETTER</span> · <span class="stress">LATER</span></p>
+      <p><em>a</em> → /ə/ weak. Stress on <strong>little, better, today, lot, better, later</strong>. This is a rhythmic pair: <em>a-LIT-tle-BET-ter-to-DAY — a-LOT-BET-ter-LA-ter</em>. Clap on every stressed syllable — the rhythm is even, like a metronome. Flap T in <em>little</em> → <span class="flap">liddle</span>, <em>better</em> → <span class="flap">bedder</span>, <em>later</em> → <span class="flap">lader</span>. R-colored vowels in <em>better</em>, <em>later</em>.</p>
+    </div>
+  </details>
+
+  <!-- ================= 4. FINAL TASK ================= -->
+  <h2>4. Final Task: Read with Stress</h2>
+  <p class="tip">Read the monologue aloud. Stressed words are in <span class="stress">CAPITALS</span>. Function words are <span class="weak">light italics</span>. Open the explanation after each sentence.</p>
+
+  <div class="sentence"><span class="weak">Hey,</span> <span class="stress">EVERYBODY</span>, <span class="weak">welcome</span> <span class="stress">BACK</span>.</div>
+  <details>
+    <summary>Explanation</summary>
+    <div class="body"><p><em>Hey</em> — weak, like an opener. Stress on <strong>everybody, back</strong>. <em>welcome</em> may be weaker in fast speech. <strong>back</strong> falls down at the end.</p></div>
+  </details>
+
+  <div class="sentence"><span class="weak">Today</span> <span class="weak">I</span> <span class="stress">WANT</span> <span class="weak">to</span> <span class="stress">TALK</span> <span class="weak">about</span> <span class="stress">SOMETHING</span> <span class="stress">PRETTY</span> <span class="stress">SIMPLE</span>.</div>
+  <details>
+    <summary>Explanation</summary>
+    <div class="body"><p>Stress on <strong>want, talk, something, pretty, simple</strong>. <em>to</em> → /tə/, <em>about</em> → /əˈbaʊt/ fast. <em>pretty</em> has flap T: <span class="flap">preddy</span>.</p></div>
+  </details>
+
+  <div class="sentence"><span class="weak">The</span> <span class="stress">FIRST</span> <span class="stress">PIZZA</span> <span class="weak">was</span> <span class="stress">TERRIBLE</span>.</div>
+  <details>
+    <summary>Explanation</summary>
+    <div class="body"><p>Stress on <strong>first, pizza, terrible</strong>. <em>The</em> → /ðə/, <em>was</em> → /wəz/. Voice falls at the end — it is a statement. <em>terrible</em> has a strong American /r/: <span class="flap">terrrəbəl</span>.</p></div>
+  </details>
+
+  <div class="sentence"><span class="weak">But</span> <span class="weak">here’s</span> <span class="weak">the</span> <span class="stress">THING</span>.</div>
+  <details>
+    <summary>Explanation</summary>
+    <div class="body"><p>Only <strong>thing</strong> is stressed. <em>But, here’s, the</em> — fast and weak. Voice falls. This is a classic spoken hook: stress on the last word.</p></div>
+  </details>
+
+  <div class="sentence"><span class="weak">I</span> <span class="stress">DIDN’T</span> <span class="stress">QUIT</span>.</div>
+  <details>
+    <summary>Explanation</summary>
+    <div class="body"><p>Stress on <strong>didn’t, quit</strong>. <em>I</em> → /aɪ/ weak. <em>didn’t</em> is stressed because it is a negative — it carries the key meaning.</p></div>
+  </details>
+
+  <div class="sentence"><span class="weak">You</span> <span class="stress">DON’T</span> <span class="weak">have</span> <span class="weak">to</span> <span class="weak">be</span> <span class="stress">AMAZING</span> <span class="weak">on</span> <span class="stress">DAY</span> <span class="stress">ONE</span>.</div>
+  <details>
+    <summary>Explanation</summary>
+    <div class="body"><p>Stress on <strong>don’t, amazing, day, one</strong>. <em>You</em> → /jə/, <em>have to</em> → /hæftə/, <em>be</em> → /bi/, <em>on</em> → /ən/ — all weak. <em>don’t</em> is stressed (negative). <em>day one</em> — two stressed syllables in a row, voice goes higher.</p></div>
+  </details>
+
+  <div class="sentence"><span class="stress">A</span> <span class="stress">LITTLE</span> <span class="stress">BETTER</span> <span class="stress">TODAY</span>, <span class="stress">A</span> <span class="stress">LOT</span> <span class="stress">BETTER</span> <span class="stress">LATER</span>.</div>
+  <details>
+    <summary>Explanation</summary>
+    <div class="body"><p>Almost everything is stressed — this is a rhythmic pair. <em>a</em> → /ə/ weak, but <strong>little, better, today, lot, better, later</strong> are all stressed. Clap: <em>a-LIT-tle-BET-ter-to-DAY, a-LOT-BET-ter-LA-ter</em>. Flap T in <em>little</em> → <span class="flap">liddle</span>, <em>better</em> → <span class="flap">bedder</span>, <em>later</em> → <span class="flap">lader</span>. R-colored vowels in <em>better, later</em>.</p></div>
+  </details>
+
+  <div class="sentence"><span class="weak">And</span> <span class="stress">WHO</span> <span class="stress">KNOWS</span>?</div>
+  <details>
+    <summary>Explanation</summary>
+    <div class="body"><p>Stress on <strong>who, knows</strong>. <em>And</em> → /ən/ weak. This is a question — voice <strong>rises</strong> at the end. Compare with a statement: voice would fall.</p></div>
+  </details>
+
+  <div class="sentence"><span class="stress">MAYBE</span> <span class="stress">ONE</span> <span class="stress">DAY</span>, <span class="stress">SOMEBODY</span> <span class="weak">will</span> <span class="stress">ASK</span> <span class="weak">you</span> <span class="weak">for</span> <span class="stress">SECONDS</span>.</div>
+  <details>
+    <summary>Explanation</summary>
+    <div class="body"><p>Stress on <strong>maybe, one, day, somebody, ask, seconds</strong>. <em>will</em> → /wəl/, <em>you</em> → /jə/, <em>for</em> → /fə/ — weak. <em>ask for seconds</em> — idiom “ask for more food”, <em>seconds</em> is stressed because it is the key word. <em>ask</em> has flat æ: <span class="flap">æsk</span>.</p></div>
+  </details>
+
+  <footer>American Pronunciation & Sentence Stress · B1 · reading aloud</footer>
+</div>
+</body>
+</html>
